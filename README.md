@@ -10,6 +10,7 @@ Two Android apps for reading web novels and your own EPUB files, built with Flut
 
 - 💰 **In-app purchase sales:** up about 70%
 - 👥 **New readers:** up 13%, with no paid ads
+- 👀 **Store page visits:** up 29%, also with no paid ads
 - 🛠️ **Readers who hit a crash:** 29% fewer
 - ⏱️ **Time in the app:** about 2 hours a day per active reader
 - 🌍 **Daily readers:** about 5,700 across both apps
@@ -19,6 +20,7 @@ Two Android apps for reading web novels and your own EPUB files, built with Flut
 
 - **In-app purchases:** Google Play sales reports, Nov 2–30 vs Dec 1–28, without test purchases. Includes subscriptions and one-time purchases.
 - **New readers:** Google Analytics, Nov 1–28 vs Dec 1–28, without our test country.
+- **Store page visits:** Google Play Console, people who could install the app, Nov 30–Dec 27 vs the 28 days before.
 - **Crashes:** Google Play, share of daily users who saw a crash: 0.36% to 0.26%.
 - **Time and daily readers:** Google Analytics, December 2026.
 
