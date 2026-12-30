@@ -6,21 +6,24 @@ Hi, I'm Lee 👋 I like building things I use myself. Here's what keeps me busy 
 
 Two Android apps for reading web novels and your own EPUB files, built with Flutter. We're a team of two, and I run most of the day-to-day work.
 
-**📈 Key highlights (one app, December 2026 vs November)**
+**📈 Key highlights (December 2026)**
 
-- 💰 **In-app purchase sales:** up about 70%
-- 👥 **New readers:** up 13%, with no paid ads
-- 👀 **Store page visits:** up 29%, also with no paid ads
-- 🛠️ **Readers who hit a crash:** 29% fewer
-- ⏱️ **Time in the app:** about 2 hours a day per active reader
-- 🌍 **Daily readers:** about 5,700 across both apps
+New readers come in waves: they peak in early summer and thin out in autumn. This year the quiet spell ran longer than usual, and December broke it.
+
+- 💰 **Best month so far for in-app purchases:** up about 70% from November, in a month that usually dips
+- 👀 **Store page visits up 29%** with no paid ads, after a five-month slide
+- 🛠️ **29% fewer readers hit a crash**
+- ⏱️ **About 2 hours of reading a day** per active reader
+- 🌍 **About 5,700 daily readers** across both apps
 
 <details>
 <summary>Where these numbers come from</summary>
 
-- **In-app purchases:** Google Play sales reports, Nov 2–30 vs Dec 1–28, without test purchases. Includes subscriptions and one-time purchases.
-- **New readers:** Google Analytics, Nov 1–28 vs Dec 1–28, without our test country.
-- **Store page visits:** Google Play Console, people who could install the app, Nov 30–Dec 27 vs the 28 days before.
+The first four are for one app, compared with November 2026.
+
+- **In-app purchases:** Google Play sales reports, Nov 2–30 vs Dec 1–28, without test purchases. Includes subscriptions and one-time purchases. "Best month" and "usually dips" compare every month since 2022.
+- **Store page visits:** Google Play Console, people who could install the app, Nov 30–Dec 27 vs the 28 days before. The slide: Google Play store reports, June–November 2026.
+- **Seasons:** Google Analytics, new readers by month since 2023, without those from ads.
 - **Crashes:** Google Play, share of daily users who saw a crash: 0.36% to 0.26%.
 - **Time and daily readers:** Google Analytics, December 2026.
 
