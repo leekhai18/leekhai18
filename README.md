@@ -31,9 +31,16 @@ The first four are for one app, compared with November 2026.
 
 ### 🤖 Software development bots
 
-I work with seven AI agents that help run these apps. Two write code. The others check releases, answer reviews, track results, plan the work and keep everyone in sync. They handle the routine stuff. I make the big calls, like releases and prices.
+I set up a small automated team to help run these apps: seven AI agents and one operations hub, all on a Mac mini. Two agents write code. The others check releases, answer reviews, track results, plan the work and keep everyone in sync.
 
-My favorite lesson so far: one day the release monitor told me everything was fine. It was watching the wrong build! 😅 Now I always ask how many people are behind a number before I trust it.
+- 🛰️ **One hub, app-ops:** checks every new version around the clock and pauses the release by itself if crashes jump. If a bot's run fails, it tries again and tells me.
+- 📏 **One rulebook:** I change a rule once, and every bot works from the new version.
+- 🧠 **Shared context:** one book of facts for all bots, each with an owner and a source. A weekly check flags the ones that have gone stale.
+- 🧹 **Clean data by default:** daily numbers from Google Play and Analytics land in one format, with test purchases filtered out. A day only counts once its numbers have settled.
+
+The routine stuff runs without me. I make the big calls, like releases and prices.
+
+My favorite lesson so far: every bot used to keep its own copy of my rules. One day I cut the limit on heavy jobs from four to one, and one bot's notes still said four. 😅 The bot wasn't broken, its copy was just old. Now each rule and fact lives in one place, and the bots look it up.
 
 ### 🇻🇳 vn-ews
 
